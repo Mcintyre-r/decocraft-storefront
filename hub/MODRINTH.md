@@ -30,37 +30,16 @@ As the collection expands into smaller themed packs, you'll be able to discover 
 
 **Choose a pack to view its page.** These banners currently link to the GitHub preview for each pack. Replace those destinations with the public Modrinth pack pages after publication.
 
-[![Decocraft Megapack](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/megapack/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/megapack.md)
-
-[![Decocraft Asia](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/asia/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/asia.md)
-
-[![Decocraft City Life](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/city-life/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/city-life.md)
-
-[![Decocraft Cottage Core](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/cottage-core/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/cottage-core.md)
-
-[![Decocraft Decopops](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/decopops/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/decopops.md)
-
-[![Decocraft Food](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/food/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/food.md)
-
-[![Decocraft Hobbies](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/hobbies/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/hobbies.md)
-
-[![Decocraft Kids](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/kids/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/kids.md)
-
-[![Decocraft Lighting](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/lighting/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/lighting.md)
-
-[![Decocraft Medieval](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/medieval/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/medieval.md)
-
-[![Decocraft Paintings](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/paintings/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/paintings.md)
-
-[![Decocraft Pets](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/pets/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/pets.md)
-
-[![Decocraft Pride](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/pride/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/pride.md)
-
-[![Decocraft Seasons](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/seasons/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/seasons.md)
-
-[![Decocraft Vehicles](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/vehicles/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/vehicles.md)
-
-[![Decocraft World Flags](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/world-flags/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/world-flags.md)
+| | |
+|:---:|:---:|
+| [![Decocraft Megapack](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/megapack/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/megapack.md) | [![Decocraft Asia](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/asia/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/asia.md) |
+| [![Decocraft City Life](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/city-life/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/city-life.md) | [![Decocraft Cottage Core](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/cottage-core/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/cottage-core.md) |
+| [![Decocraft Decopops](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/decopops/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/decopops.md) | [![Decocraft Food](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/food/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/food.md) |
+| [![Decocraft Hobbies](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/hobbies/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/hobbies.md) | [![Decocraft Kids](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/kids/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/kids.md) |
+| [![Decocraft Lighting](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/lighting/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/lighting.md) | [![Decocraft Medieval](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/medieval/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/medieval.md) |
+| [![Decocraft Paintings](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/paintings/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/paintings.md) | [![Decocraft Pets](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/pets/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/pets.md) |
+| [![Decocraft Pride](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/pride/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/pride.md) | [![Decocraft Seasons](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/seasons/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/seasons.md) |
+| [![Decocraft Vehicles](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/vehicles/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/vehicles.md) | [![Decocraft World Flags](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/world-flags/banner.png)](https://github.com/Mcintyre-r/decocraft-storefront/blob/main/packs/world-flags.md) |
 
 ### Getting started with modular Decocraft
 
