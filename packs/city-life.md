@@ -1,16 +1,6 @@
-<!-- DRAFT: Verify content, version support, dependencies and final URLs before publishing. -->
-
 <p align="center">
-  <img src="../assets/city-life/keyart.png" alt="Decocraft City Life" width="700">
+  <img src="https://cdn.modrinth.com/data/cached_images/f8e974432accd2650d20b0f1c084c01ef85b27be.png" alt="Decocraft Cottagecore" width="700">
 </p>
-
-[![Discord](../assets/city-life/social-discord.svg)](https://discord.gg/REPLACE_ME)
-[![Modrinth](../assets/city-life/social-modrinth.svg)](https://modrinth.com/mod/REPLACE_ME)
-[![CurseForge](../assets/city-life/social-curseforge.svg)](https://www.curseforge.com/minecraft/mc-mods/REPLACE_ME)
-
-# Decocraft: City Life
-
-> The details of everyday city living
 
 ## Description
 
@@ -31,8 +21,6 @@ Furnish bustling streets, storefronts, urban homes, and other city-inspired spac
 
 ## Explore more Decocraft
 
-[![Explore Decocraft](../assets/shared/back-to-decocraft.svg)](https://modrinth.com/mod/decocraft)
+Visit the main Decocraft hub to browse all themed packs.  
 
-[Visit the main Decocraft hub](https://modrinth.com/mod/decocraft) to browse all themed packs.
-
-*Draft storefront text. Social links must be replaced and dependencies verified before publishing.*
+[![decocraft](https://cdn.modrinth.com/data/cached_images/a85238269535d941dedf74e69f3852f08c6ce398.png)](https://modrinth.com/project/decocraft)
