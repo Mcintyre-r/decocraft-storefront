@@ -1,16 +1,6 @@
-<!-- DRAFT: Verify content, version support, dependencies and final URLs before publishing. -->
-
 <p align="center">
-  <img src="../assets/medieval/keyart.png" alt="Decocraft Medieval" width="700">
+  <img src="https://cdn.modrinth.com/data/cached_images/b205acb6222746df0f3c1b1539e03687a9577351.png" alt="Decocraft Pets" width="700">
 </p>
-
-[![Discord](../assets/medieval/social-discord.svg)](https://discord.gg/REPLACE_ME)
-[![Modrinth](../assets/medieval/social-modrinth.svg)](https://modrinth.com/mod/REPLACE_ME)
-[![CurseForge](../assets/medieval/social-curseforge.svg)](https://www.curseforge.com/minecraft/mc-mods/REPLACE_ME)
-
-# Decocraft: Medieval
-
-> Bring the old world to life
 
 ## Description
 
@@ -31,8 +21,6 @@ Make castles, halls, taverns, and historic villages feel richly furnished. Combi
 
 ## Explore more Decocraft
 
-[![Explore Decocraft](../assets/shared/back-to-decocraft.svg)](https://modrinth.com/mod/decocraft)
+Visit the main Decocraft hub to browse all themed packs.  
 
-[Visit the main Decocraft hub](https://modrinth.com/mod/decocraft) to browse all themed packs.
-
-*Draft storefront text. Social links must be replaced and dependencies verified before publishing.*
+[![decocraft](https://cdn.modrinth.com/data/cached_images/a85238269535d941dedf74e69f3852f08c6ce398.png)](https://modrinth.com/project/decocraft)
