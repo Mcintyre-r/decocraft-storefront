@@ -84,5 +84,6 @@ A: Make sure your Minecraft version and loader match the mod files you installed
 A: The existing Decocraft FAQ allows use in modpacks. Check the applicable project license and current distribution rules before redistributing mod files.
 
 ---
-
+### Partnered with Essential
+[![Two minecraft players and 2 sheep](https://cdn.modrinth.com/data/cached_images/d2f1ca75ef5ed3453dafced0599fc4c0d53137f0.png)](https://essential.gg/x/decocraft)
 
