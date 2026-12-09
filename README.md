@@ -3,8 +3,8 @@
 ![Decocraft](https://cdn.modrinth.com/data/IZJSgKZe/images/719a81fbe9d8760f26e3bde020f64029f1623f39.png)
 
 <p align="center">
-   <a href=""><img src="https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/social/instagram.png" alt="Instagram" width="180"></a>
-  <a href=""><img src="https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/social/youtube.png" alt="YouTube" width="180"></a>
+   <a href="https://www.instagram.com/decocraftmod"><img src="https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/social/instagram.png" alt="Instagram" width="180"></a>
+  <a href="https://www.youtube.com/@decocraftmod"><img src="https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/social/youtube.png" alt="YouTube" width="180"></a>
   <!--<img src="https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/social/tiktok.png" alt="TikTok" width="180">-->
 </p>
 
@@ -38,7 +38,7 @@ As the collection expands into smaller themed packs, you'll be able to discover 
 | [![Decocraft World Flags](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/world-flags/banner.png)](https://modrinth.com/project/decocraft-worldflags/)| [![Decocraft Pets](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/pets/banner.png)](https://modrinth.com/project/decocraft-pets/) |
 | [![Decocraft Pride](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/pride/banner.png)](https://modrinth.com/project/decocraft-pride/) | [![Decocraft Seasons](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/seasons/banner.png)](https://modrinth.com/project/decocraft-seasons/) |
 
-*For those looking for older versions of decocraft models out legacy edition is available [here](https://modrinth.com/project/decocraft-legacy/)*
+*For those looking for older versions of Decocraft models our legacy edition is available [here](https://modrinth.com/project/decocraft-legacy/)*
 
 
 ### Getting started with modular Decocraft
