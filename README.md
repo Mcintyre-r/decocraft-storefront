@@ -5,7 +5,7 @@
 <p align="center">
    <a href="https://www.instagram.com/decocraftmod"><img src="https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/social/instagram.png" alt="Instagram" width="180"></a>
   <a href="https://www.youtube.com/@decocraftmod"><img src="https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/social/youtube.png" alt="YouTube" width="180"></a>
-  <!--<img src="https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/social/tiktok.png" alt="TikTok" width="180">-->
+  <a href="https://www.tiktok.com/@decocraftmod"><img src="https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/social/tiktok.png" alt="TikTok" width="180"></a>
 </p>
 
 **Bring your Minecraft builds to life with thousands of decorations, furniture pieces, and animated details.**
