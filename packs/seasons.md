@@ -1,16 +1,6 @@
-<!-- DRAFT: Verify content, version support, dependencies and final URLs before publishing. -->
-
 <p align="center">
-  <img src="../assets/seasons/keyart.png" alt="Decocraft Seasons" width="700">
+  <img src="https://cdn.modrinth.com/data/cached_images/323972a306e3283ee8eead1d18597498d084229a.png" alt="Decocraft Seasons" width="700">
 </p>
-
-[![Discord](../assets/seasons/social-discord.svg)](https://discord.gg/REPLACE_ME)
-[![Modrinth](../assets/seasons/social-modrinth.svg)](https://modrinth.com/mod/REPLACE_ME)
-[![CurseForge](../assets/seasons/social-curseforge.svg)](https://www.curseforge.com/minecraft/mc-mods/REPLACE_ME)
-
-# Decocraft: Seasons
-
-> Every season has its charm
 
 ## Description
 
@@ -31,8 +21,6 @@ Mark the changing seasons through themed decorative touches. Combine this theme 
 
 ## Explore more Decocraft
 
-[![Explore Decocraft](../assets/shared/back-to-decocraft.svg)](https://modrinth.com/mod/decocraft)
+Visit the main Decocraft hub to browse all themed packs.  
 
-[Visit the main Decocraft hub](https://modrinth.com/mod/decocraft) to browse all themed packs.
-
-*Draft storefront text. Social links must be replaced and dependencies verified before publishing.*
+[![decocraft](https://cdn.modrinth.com/data/cached_images/a85238269535d941dedf74e69f3852f08c6ce398.png)](https://modrinth.com/project/decocraft)
