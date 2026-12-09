@@ -61,6 +61,7 @@ Follow Decocraft's community channels for news, build inspiration, and release u
 ## Check Out Our Other Mods!
 
 Explore the creator's other projects and future announcements through the official Decocraft community and storefront profiles. Links to individual projects can be added here once confirmed.
+
 [![Decocraft Nature Icon](https://cdn.modrinth.com/data/cached_images/9bb85337c42ae7cd633eda3a2e8c21cb181548f7.png)](https://modrinth.com/mod/deconature)
 
 ## ❓ FAQ
