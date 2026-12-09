@@ -51,15 +51,17 @@ Follow Decocraft's community channels for news, build inspiration, and release u
 
 ### Credits
 
-- **ProfMobius** — Lead Coder
-- **RazzleberryFox** — 3D Models / Coder
-- **PhiiDelity** — Social Media Manager
-- **Momoko** — 3D Models / Coder
+- **RazzleberryFox** — Art Director / 3D Models / Coder
+- **Momoko** — 3D Models / Lead Coder / Animator
+- **PhiiDelity** — Project Manager / Social Media Manager
 - **CiciHoneyBee** — 3D Models
+- **Triple Headed Sheep** - 3D Models
+- **ProfMobius** — Lead Coder (Retired)
 
 ## Check Out Our Other Mods!
 
 Explore the creator's other projects and future announcements through the official Decocraft community and storefront profiles. Links to individual projects can be added here once confirmed.
+[![Decocraft Nature Icon](https://cdn.modrinth.com/data/cached_images/9bb85337c42ae7cd633eda3a2e8c21cb181548f7.png)](https://modrinth.com/mod/deconature)
 
 ## ❓ FAQ
 
