@@ -38,6 +38,8 @@ As the collection expands into smaller themed packs, you'll be able to discover 
 | [![Decocraft World Flags](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/world-flags/banner.png)](https://modrinth.com/project/decocraft-worldflags/)| [![Decocraft Pets](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/pets/banner.png)](https://modrinth.com/project/decocraft-pets/) |
 | [![Decocraft Pride](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/pride/banner.png)](https://modrinth.com/project/decocraft-pride/) | [![Decocraft Seasons](https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/seasons/banner.png)](https://modrinth.com/project/decocraft-seasons/) |
 
+*For those looking for older versions of decocraft models out legacy edition is available [here](https://modrinth.com/project/decocraft-legacy/)*
+
 
 ### Getting started with modular Decocraft
 
@@ -83,4 +85,4 @@ A: The existing Decocraft FAQ allows use in modpacks. Check the applicable proje
 
 ---
 
-*Storefront redesign preview. The banner links currently open GitHub pack-page drafts; swap their destinations for public Modrinth or CurseForge pack URLs once those pages are published.*
+
