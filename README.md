@@ -3,14 +3,12 @@
 ![Decocraft](https://cdn.modrinth.com/data/IZJSgKZe/images/719a81fbe9d8760f26e3bde020f64029f1623f39.png)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/social/instagram.png" alt="Instagram" width="180">
-  <img src="https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/social/youtube.png" alt="YouTube" width="180">
-  <img src="https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/social/tiktok.png" alt="TikTok" width="180">
+   <a href=""><img src="https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/social/instagram.png" alt="Instagram" width="180"></a>
+  <a href=""><img src="https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/social/youtube.png" alt="YouTube" width="180"></a>
+  <!--<img src="https://raw.githubusercontent.com/Mcintyre-r/decocraft-storefront/3907d9a3c38f40046d1c992dfa7bbd84bf48d4f0/assets/social/tiktok.png" alt="TikTok" width="180">-->
 </p>
 
 **Bring your Minecraft builds to life with thousands of decorations, furniture pieces, and animated details.**
-
-[Decocraft on Modrinth](https://modrinth.com/mod/decocraft) · [Decocraft on CurseForge](https://www.curseforge.com/minecraft/mc-mods/decocraft)
 
 </div>
 
@@ -45,9 +43,10 @@ As the collection expands into smaller themed packs, you'll be able to discover 
 
 The pack collection is being prepared for release. Each pack page will describe its supported Minecraft versions, mod loaders, required base components, and other dependencies once those details are verified. **Do not assume that requirements from older all-in-one Decocraft versions apply to the modular packs.**
 
-## 💬 Join us on Discord!
-
-Follow Decocraft's community channels for news, build inspiration, and release updates. **Official Discord invite URL: to be added.**
+## Join us on Discord!
+<a href="https://discord.gg/APSNpRAWhV">
+  <img src="https://discordapp.com/api/guilds/229690400816889856/widget.png?style=banner2" alt="Discord Banner">
+</a>
 
 ### Credits
 
@@ -60,7 +59,7 @@ Follow Decocraft's community channels for news, build inspiration, and release u
 
 ## Check Out Our Other Mods!
 
-Explore the creator's other projects and future announcements through the official Decocraft community and storefront profiles. Links to individual projects can be added here once confirmed.
+Explore our other projects and future announcements through the official Decocraft community and storefront profiles. Links to individual projects can be added here once confirmed.
 
 [![Decocraft Nature Icon](https://cdn.modrinth.com/data/cached_images/9bb85337c42ae7cd633eda3a2e8c21cb181548f7.png)](https://modrinth.com/mod/deconature)
 
