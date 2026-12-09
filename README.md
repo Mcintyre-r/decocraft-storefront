@@ -45,11 +45,6 @@ As the collection expands into smaller themed packs, you'll be able to discover 
 
 *For those looking for older versions of Decocraft models our legacy edition is available [here](https://modrinth.com/project/decocraft-legacy/)*
 
-
-### Getting started with modular Decocraft
-
-The pack collection is being prepared for release. Each pack page will describe its supported Minecraft versions, mod loaders, required base components, and other dependencies once those details are verified. **Do not assume that requirements from older all-in-one Decocraft versions apply to the modular packs.**
-
 ## Join us on Discord!
 <a href="https://discord.gg/APSNpRAWhV">
   <img src="https://discordapp.com/api/guilds/229690400816889856/widget.png?style=banner2" alt="Discord Banner">
