@@ -77,7 +77,7 @@ A: Requirements are release-specific and have not yet been confirmed for all upc
 
 **Q: My game takes a long time to load or crashes. What should I try?**
 
-A: Make sure your Minecraft version and loader match the mod files you installed, verify the required dependencies, and check your available memory. The existing Decocraft page historically recommended allocating at least 4 GB of RAM; actual needs vary by installation and modpack.
+A: Make sure your Minecraft version and loader match the mod files you installed, verify the required dependencies, and check your available memory. Please allocate AT LEAST 4GB RAM to your Minecraft!
 
 **Q: Can I include Decocraft in a modpack?**
 
