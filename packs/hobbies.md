@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="![Hobbies](https://cdn.modrinth.com/data/cached_images/ef42b79955106c2cef29507054cdb3ace248eb9e.png)" alt="Decocraft Hobbies" width="700">
+  <img src="https://cdn.modrinth.com/data/cached_images/ef42b79955106c2cef29507054cdb3ace248eb9e.png" alt="Decocraft Hobbies" width="700">
 </p>
 
 ## Description
