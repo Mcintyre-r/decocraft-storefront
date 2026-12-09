@@ -1,7 +1,5 @@
-<!-- DRAFT: Verify content, version support, dependencies and final URLs before publishing. -->
-
 <p align="center">
-  <img src="../assets/pets/keyart.png" alt="Decocraft Pets" width="700">
+  <img src="https://cdn.modrinth.com/data/cached_images/676db9f6f8f87f9491b6e60c39ed8fe62289ff3c.png" alt="Decocraft Pets" width="700">
 </p>
 
 ## Description
@@ -23,6 +21,8 @@ Build cozy spaces inspired by pets and the creatures you care about. Combine thi
 
 ## Explore more Decocraft
 
-[![Explore Decocraft](../assets/shared/back-to-decocraft.svg)](https://modrinth.com/mod/decocraft)
+Visit the main Decocraft hub to browse all themed packs.  
 
-[Visit the main Decocraft hub](https://modrinth.com/mod/decocraft) to browse all themed packs.
+[![decocraft](https://cdn.modrinth.com/data/cached_images/a85238269535d941dedf74e69f3852f08c6ce398.png)](https://modrinth.com/project/decocraft)
+
+
